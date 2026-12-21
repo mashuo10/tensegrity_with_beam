@@ -10,7 +10,7 @@ close all;
 % Manually specify node positions of double layer prism.
 R=1;
 h=2;
-q=3;
+q=5;
 N=zeros(3,2*q)
 N(:,1)=[R,0,0]';
 beta=2*pi/q;

@@ -1,6 +1,5 @@
 function [fig_out] = tenseg_plot_stress_3d( N,C_b,C_s,fig_handle,highlight_nodes,view_vec, PlotTitle, R3Ddata,strut_data)
 % The source code is from the following link:
-% https://github.com/ramaniitrgoyal92/Modeling_of_Tensegrity_Structures_MOTES/blob/master/Function_Library/tenseg_plot.m%
 % /* This Source Code Form is subject to the terms of the Mozilla Public
 % * License, v. 2.0. If a copy of the MPL was not distributed with this
 % * file, You can obtain one at http://mozilla.org/MPL/2.0/.
